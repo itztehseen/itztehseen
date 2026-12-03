@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Sunny Shahzad 👋
 
-<!--
-**itztehseen/itztehseen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer from Karachi, Pakistan. I build websites, local SEO systems, and business software — currently building **BuildRise**, a construction & fabrication ERP.
 
-Here are some ideas to get you started:
+## What I do
+- **Web development** — Laravel, React, PHP, JavaScript, Tailwind CSS
+- **WordPress + Elementor** — business websites and local SEO
+- **Business software** — ERP, expense ledgers, invoicing and delivery challans
+- **Local SEO** — Google Business Profile, citations, rank tracking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **BuildRise** — Construction & fabrication ERP (40 modules: vouchers, BOQ, challans, attendance, payroll, inventory). Laravel 11 + React + PostgreSQL.
+- **MJ Concreting & Earthmoving** — Website + local SEO (Adelaide, Australia)
+- **CodeJet** — Local-first developer tools (in progress)
+
+## Contact
+- Email: itztehseen@gmail.com
